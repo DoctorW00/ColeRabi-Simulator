@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=ColeRabi Simulator
-Comment=ColeRabi Simulator - 3D-Jump-'n'-Collect
+Comment=ColeRabi Simulator - 3D-Jump and Collect
 Exec=colerabi-simulator
 Icon=io.github.DoctorW00.ColeRabi-Simulator
 Categories=Game;ArcadeGame;
