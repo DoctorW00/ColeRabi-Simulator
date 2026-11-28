@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>io.github.doctorw00.colerabisimulator</id>
+  <id>io.github.doctorw00.colerabi-simulator</id>
   <name>ColeRabi Simulator</name>
   <summary>ColeRabi Simulator - 3D-Jump-and-Collect</summary>
   <developer id="io.github.doctorw00">
