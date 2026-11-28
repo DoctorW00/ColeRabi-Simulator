@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>io.github.DoctorW00.ColeRabi-Simulator</id>
+  <id>io.github.doctorw00.colerabi-simulator</id>
   <name>ColeRabi Simulator</name>
   <summary>ColeRabi Simulator - 3D-Jump-'n'-Collect</summary>
   <developer id="io.github.DoctorW00">
@@ -25,12 +25,12 @@
     </p>
   </description>
   
-  <launchable type="desktop-id">io.github.DoctorW00.ColeRabi-Simulator.desktop</launchable>
+  <launchable type="desktop-id">io.github.doctorw00.colerabi-simulator.desktop</launchable>
   
   <screenshots>
     <screenshot type="default">
       <caption>Screenshot</caption>
-      <image>https://github.com/DoctorW00/ColeRabi-Simulator/blob/main/colerabi-simulator-screen-001s.png</image>
+      <image>https://raw.githubusercontent.com/DoctorW00/ColeRabi-Simulator/refs/heads/main/colerabi-simulator-screen-001s.png</image>
     </screenshot>
   </screenshots>
   
