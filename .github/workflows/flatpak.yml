@@ -1,0 +1,34 @@
+name: Build & Lint Flatpak
+
+on:
+  push:
+    paths:
+      - 'packaging/linux/**'
+      - '.github/workflows/flatpak.yml'
+  workflow_dispatch:
+
+jobs:
+  build-flatpak:
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:freedesktop-24.08
+      options: --privileged
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: 1. Manifest mit Flathub-Linter prüfen
+        run: |
+          flatpak-builder-lint manifest packaging/linux/io.github.DoctorW00.ColeRabi-Simulator.yml
+
+      - name: 2. Flatpak bauen & exportieren
+        uses: flatpak/flatpak-github-actions/flatpak-builder@v6
+        with:
+          bundle: mein-spiel.flatpak
+          manifest-path: packaging/linux/io.github.DoctorW00.ColeRabi-Simulator.yml
+          repository-name: repo
+
+      - name: 3. Gebautes Repo mit Flathub-Linter prüfen
+        run: |
+          flatpak-builder-lint repo repo
