@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>io.github.doctorw00.colerabi-simulator</id>
+  <id>io.github.doctorw00.colerabisimulator</id>
   <name>ColeRabi Simulator</name>
   <summary>ColeRabi Simulator - 3D-Jump-and-Collect</summary>
   <developer id="io.github.doctorw00">
@@ -18,14 +18,14 @@
   
   <description>
     <p>
-      ColeRabi Simulator - 3D-Jump-'n'-Collect!
+      ColeRabi Simulator - 3D-Jump-n-Collect!
     </p>
     <p>
       Optional kannst du deine besten Ergebnisse über die Online-Bestenliste mit anderen Spielern vergleichen.
     </p>
   </description>
   
-  <launchable type="desktop-id">io.github.doctorw00.colerabi-simulator.desktop</launchable>
+  <launchable type="desktop-id">io.github.doctorw00.colerabisimulator.desktop</launchable>
   
   <screenshots>
     <screenshot type="default">
