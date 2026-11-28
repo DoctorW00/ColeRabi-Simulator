@@ -16,13 +16,13 @@ jobs:
 
       - name: 1. Manifest mit Flathub-Linter prüfen
         run: |
-          flatpak-builder-lint manifest packaging/linux/io.github.doctorw00.colerabi-simulator.yml
+          flatpak-builder-lint manifest packaging/linux/io.github.doctorw00.colerabisimulator.yml
 
       - name: 2. Flatpak bauen & exportieren
         uses: flatpak/flatpak-github-actions/flatpak-builder@v6
         with:
           bundle: mein-spiel.flatpak
-          manifest-path: packaging/linux/io.github.doctorw00.colerabi-simulator.yml
+          manifest-path: packaging/linux/io.github.doctorw00.colerabisimulator.yml
           repo-dir: repo
           mirror-screenshots-url: https://dl.flathub.org/media
 
