@@ -24,7 +24,7 @@ jobs:
           bundle: mein-spiel.flatpak
           manifest-path: packaging/linux/io.github.doctorw00.colerabi-simulator.yml
           repo-dir: repo
-          mirror-screenshots-url: https://flathub.org
+          mirror-screenshots-url: https://dl.flathub.org/media
 
       - name: 3. Gebautes Repo mit Flathub-Linter prüfen
         run: |
