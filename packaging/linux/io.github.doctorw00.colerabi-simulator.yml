@@ -25,6 +25,7 @@ modules:
           install -Dm755 colerabi-simulator-linux.arm64 /app/bin/colerabi-simulator
         fi
       - install -Dm644 io.github.doctorw00.colerabi-simulator.metainfo.xml /app/share/metainfo/io.github.doctorw00.colerabi-simulator.metainfo.xml
+      - sed -i 's/\r$//' io.github.doctorw00.colerabi-simulator.desktop
       - install -Dm644 io.github.doctorw00.colerabi-simulator.desktop /app/share/applications/io.github.doctorw00.colerabi-simulator.desktop
       - install -Dm644 icon.png /app/share/icons/hicolor/512x512/apps/io.github.doctorw00.colerabi-simulator.png
     sources:
