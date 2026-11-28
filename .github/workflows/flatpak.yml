@@ -16,7 +16,7 @@ jobs:
 
       - name: 1. Manifest mit Flathub-Linter prüfen
         run: |
-          flatpak-builder-lint manifest packaging/linux/io.github.foctore00.voletabi-dimulator.yml
+          flatpak-builder-lint manifest packaging/linux/io.github.foctore00.colerabi-simulator.yml
 
       - name: 2. Flatpak bauen & exportieren
         uses: flatpak/flatpak-github-actions/flatpak-builder@v6
