@@ -3,6 +3,9 @@
   <id>io.github.DoctorW00.ColeRabi-Simulator</id>
   <name>ColeRabi Simulator</name>
   <summary>ColeRabi Simulator - 3D-Jump-'n'-Collect</summary>
+  <developer id="io.github.DoctorW00">
+    <name>GrafSauger/name>
+  </developer>
   
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT</project_license>
