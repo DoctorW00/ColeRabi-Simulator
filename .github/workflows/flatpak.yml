@@ -1,10 +1,6 @@
 name: Build & Lint Flatpak
 
 on:
-  push:
-    paths:
-      - 'packaging/linux/**'
-      - '.github/workflows/flatpak.yml'
   workflow_dispatch:
 
 jobs:
