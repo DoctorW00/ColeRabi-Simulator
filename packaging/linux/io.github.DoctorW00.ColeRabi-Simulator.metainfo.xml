@@ -9,6 +9,12 @@
   
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT</project_license>
+
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>gamepad</control>
+  </supports>
   
   <description>
     <p>
