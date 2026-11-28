@@ -25,9 +25,9 @@ jobs:
       - name: 2. Flatpak bauen & exportieren
         uses: flatpak/flatpak-github-actions/flatpak-builder@v6
         with:
-          bundle: mein-spiel.flatpak
+          bundle: colerabi-simulator.flatpak
           manifest-path: packaging/linux/io.github.DoctorW00.ColeRabi-Simulator.yml
-          repository-name: repo
+          build-args: --repo=repo
 
       - name: 3. Gebautes Repo mit Flathub-Linter prüfen
         run: |
