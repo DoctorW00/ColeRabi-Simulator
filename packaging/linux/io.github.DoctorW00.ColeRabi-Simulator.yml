@@ -1,10 +1,11 @@
 app-id: io.github.DoctorW00.ColeRabi-Simulator
 runtime: org.freedesktop.Platform
-runtime-version: '24.08'
+runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
 command: colerabi-simulator
 
 finish-args:
+  - --require-version=1.16.0
   - --share=ipc
   - --socket=fallback-x11
   - --socket=wayland
