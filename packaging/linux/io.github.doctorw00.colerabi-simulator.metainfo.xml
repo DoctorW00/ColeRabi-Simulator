@@ -2,8 +2,8 @@
 <component type="desktop-application">
   <id>io.github.doctorw00.colerabi-simulator</id>
   <name>ColeRabi Simulator</name>
-  <summary>ColeRabi Simulator - 3D-Jump-'n'-Collect</summary>
-  <developer id="io.github.DoctorW00">
+  <summary>ColeRabi Simulator - 3D-Jump-and-Collect</summary>
+  <developer id="io.github.doctorw00">
     <name>GrafSauger/name>
   </developer>
   
