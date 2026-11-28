@@ -1,4 +1,4 @@
-app-id: io.github.doctorw00.colerabisimulator
+app-id: io.github.doctorw00.colerabi-simulator
 runtime: org.freedesktop.Platform
 runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
