@@ -23,7 +23,7 @@ jobs:
         with:
           bundle: colerabi-simulator.flatpak
           manifest-path: packaging/linux/io.github.DoctorW00.ColeRabi-Simulator.yml
-          build-args: --repo=repo
+          build-args: --repo=repo --compose-url-policy=full --mirror-screenshots-url=https://flathub.org
 
       - name: 3. Gebautes Repo mit Flathub-Linter prüfen
         run: |
